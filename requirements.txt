@@ -1,0 +1,5 @@
+mcp>=1.9,<2
+tavily-python
+azure-data-tables
+python-dotenv
+cachetools
